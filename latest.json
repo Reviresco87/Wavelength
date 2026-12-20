@@ -1,28 +1,31 @@
 {
-  "hsMetres": 1.79,
-  "tpSeconds": 22.22,
-  "mwdDeg": 209.5,
-  "spreadDeg": 21.2,
-  "seaTempC": 12.5,
+  "hsMetres": 1.59,
+  "tpSeconds": 18.18,
+  "mwdDeg": 205.3,
+  "spreadDeg": 19.5,
+  "seaTempC": 12.55,
   "windSea": {
-    "present": false
+    "hsMetres": 0.36392501316957454,
+    "tpSeconds": 1.6399999633431435,
+    "dirDeg": 342.3000051006675,
+    "present": true
   },
   "primarySwell": {
-    "hsMetres": 1.3814950104055013,
-    "tpSeconds": 8.079999819397926,
-    "dirDeg": 183.80000273883343,
+    "hsMetres": 1.2623648894319617,
+    "tpSeconds": 9.159999795258045,
+    "dirDeg": 183.10000272840261,
     "present": true
   },
   "secondarySwell": {
-    "hsMetres": 1.1382317585732282,
-    "tpSeconds": 18.019999597221613,
-    "dirDeg": 179.00000266730785,
+    "hsMetres": 0.8955967120969998,
+    "tpSeconds": 18.459999587386847,
+    "dirDeg": 178.40000265836716,
     "present": true
   },
-  "cloudCoverPercent": 90.0,
+  "cloudCoverPercent": 95.0,
   "cloudCoverPresent": true,
   "valid": true,
-  "generatedAtUnix": 1797722385,
+  "generatedAtUnix": 1797732774,
   "sources": {
     "looeBayOk": true,
     "copernicusOk": true,
